@@ -1,0 +1,86 @@
+Тестовий файл для перевірки псевдонімізації email адрес
+========================================================
+
+1. СТАНДАРТНІ ВИПАДКИ:
+
+Зв'яжіться з нами: ababagalamaga@gmail.com або напишіть на 
+contact.person@example.com для отримання додаткової інформації.
+
+Наші менеджери:
+- Іван Петренко: ivan.petrenko+sales@company.ua
+- Марія Коваленко: maria.kovalenko@ukr.net
+- Олег Сидоров: oleg.sidorov+urgent@mail.com
+
+2. КРАЙНІ ВИПАДКИ (КОРОТКІ EMAIL):
+
+Дуже короткі адреси:
+ab@test.com - два символи
+abc@test.com - три символи
+a@domain.org - один символ
+xy@gmail.com - два символи
+
+3. КРАПКИ В ЛОКАЛЬНІЙ ЧАСТИНІ:
+
+first.last@example.com
+user.name.surname@domain.org
+a.b.c.d.e@test.net
+one.two.three.four.five@company.com
+
+4. ПЛЮС ДЕСКРИПТОРИ:
+
+user+newsletter@service.com
+admin+test+dev@website.org
+customer+order12345@shop.com
+name+tag1+tag2+tag3@mail.com
+
+5. КОМБІНАЦІЇ (КРАПКИ + ПЛЮС):
+
+first.last+work@example.com
+user.name+spam@domain.org
+a.b.c+test@mail.com
+john.doe+newsletter@company.com
+
+6. ВЖЕ ПСЕВДОНІМІЗОВАНІ (НЕ ТРЕБА ЗМІНЮВАТИ):
+
+Вже оброблені адреси: ab***ga@gmail.com та us***me@test.com
+Контакт: ad***in@example.org
+
+7. СКЛАДНІ ВИПАДКИ:
+
+Email з цифрами: user123@example.com
+Email з підкресленням: first_last@domain.com
+Email з дефісом: user-name@test-domain.com
+Email з відсотком: user%test@domain.org
+
+8. РЕАЛЬНИЙ ТЕКСТ:
+
+Доброго дня!
+
+Дякуємо за ваше звернення. Будь ласка, надішліть документи на 
+documents+intake@company.ua або зателефонуйте нашому менеджеру 
+Олені Шевченко (olena.shevchenko+support@helpdesk.com).
+
+Для термінових питань пишіть директору: director@company.ua
+Бухгалтерія: accounting.department+invoices@company.ua
+
+Контакти партнерів:
+* ТОВ "Альфа": alpha.contact@partners.com
+* ПП "Бета": beta.info+cooperation@business.org
+* ФОП Іваненко: fop.ivanenko@entrepreneur.ua
+
+9. КРАЄВІ ВИПАДКИ ДЛЯ ТЕСТУВАННЯ:
+
+Порожній плюс: user+@test.com
+Тільки крапки: ...@domain.com (невалідний, але перевіримо)
+Довга адреса: verylongemailaddresswithmanysymbols@example.com
+
+10. ДУБЛІКАТИ (ПОВИННІ ОБРОБЛЯТИСЬ ОДИН РАЗ):
+
+Повторні адреси:
+ababagalamaga@gmail.com
+ababagalamaga@gmail.com
+contact.person@example.com
+contact.person@example.com
+
+---
+Кінець тестового файлу. Всього маємо різноманітні випадки для тестування!
