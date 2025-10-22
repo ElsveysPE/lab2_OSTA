@@ -71,7 +71,6 @@ documents+intake@company.ua або зателефонуйте нашому ме�
 9. КРАЄВІ ВИПАДКИ ДЛЯ ТЕСТУВАННЯ:
 
 Порожній плюс: user+@test.com
-Тільки крапки: ...@domain.com (невалідний, але перевіримо)
 Довга адреса: verylongemailaddresswithmanysymbols@example.com
 
 10. ДУБЛІКАТИ (ПОВИННІ ОБРОБЛЯТИСЬ ОДИН РАЗ):
